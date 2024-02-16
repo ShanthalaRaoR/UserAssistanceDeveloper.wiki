@@ -6,8 +6,8 @@
 ![Travel Flyer. ](https://github.com/ShanthalaRaoR/UserAssistanceDeveloper/blob/main/Travel%20Agency%20Flyer.jpg)
 
 <div align="left">
-   <a href="https://www.youtube.com/watch?v=0MQKLUkAUf8">
-      <img src="https://img.youtube.com/" style="width:100%">
+   <a href="https://www.youtube.com/watch?v=RTD6KVH3FhU">
+      <img src="https://img.youtube.com/vi/RTD6KVH3FhU/0.jpg" style="width:100%">
    </a>
 </div>
 
